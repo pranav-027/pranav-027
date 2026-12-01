@@ -34,14 +34,27 @@ Currently strengthening my backend engineering skills and building projects to e
 ### 🚀 Projects
 
 #### 🏨 Hotel Booking Backend
-A backend application for managing hotels, rooms, inventory and booking workflows.
+<sub>🟡 In Progress</sub>
 
-- REST APIs using Spring Boot
-- Relational database modelling with JPA and Hibernate
-- Hotel, room and inventory management
-- Exploring booking workflows and availability management
+A backend application for managing hotels, rooms, inventory and booking workflows, built using Spring Boot.
+
+- REST APIs for hotel and room management
+- Relational database modelling using JPA and Hibernate
+- Inventory management and room availability
+- Developing booking workflows and search functionality
 
 [View Repository](https://github.com/pranav-027)
+
+#### 💱 Currency Converter
+<sub>Mini Project</sub>
+
+A currency conversion application built using Spring Boot.
+
+- Backend application development using Spring Boot
+- Currency conversion functionality
+- REST API development
+
+[View Repository](https://github.com/pranav-027/currency-converter-spring-boot)
 
 ---
 
@@ -51,18 +64,9 @@ A backend application for managing hotels, rooms, inventory and booking workflow
 - Backend architecture and design patterns
 - Database optimization and query design
 - Docker and application deployment
-
----
-
-### 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranav-027&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranav-027&layout=compact&theme=github_dark&hide_border=true)
-
 ---
 
 ### 🤝 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-dandgaval-822377158/)
 
